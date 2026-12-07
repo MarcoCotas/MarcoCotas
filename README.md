@@ -2,17 +2,14 @@
 
 **AI Operations for billing, support and product quality** · Coimbra, Portugal (remote)
 
-I build and run the AI agent systems that keep billing, customer support and product quality working at FlopHero, a subscription poker training product. I write the spec and the acceptance tests; AI coding agents in Claude Code, which I have used daily since 2025, write the code; I check the result against the test.
+I run billing, access and support operations at FlopHero, a subscription poker training product, and I build the AI agent systems around that work. I write the spec and the acceptance checks; AI coding agents in Claude Code, which I have used since January 2026, write the code; I verify the result before it ships.
 
 ### What I have built
-- **Billing and access checks:** reconciliation between Stripe, our CRM and the login system, with alerts for cases a person needs to fix, such as a cancellation that never reached Stripe.
-- **A help center kept current by AI agents:** when the product changes, the agents flag, rewrite or create the affected articles, including new screenshots.
-- **Canary agents:** they act like normal users on the backend and the frontend, catch bugs, and hand me a report with the investigation done and a recommended fix.
-- **Outbound finder:** finds prospects, fills in their details, moves each account through its stages and raises alerts.
-- **[aiworkcentral.com](https://aiworkcentral.com/):** a job board for AI training work, built and run by agents I coordinate.
-
-### How I work
-Every bug becomes a test, so the same failure can't come back unnoticed.
+- **[aiworkcentral.com](https://aiworkcentral.com/):** a job board for AI training work, built and run with AI coding agents I direct. Nearly 4,000 commits in two months, a merge gate where no agent approves its own work (CI plus an independent reviewer agent against a written rule set), a test floor of over 16,000 tests that can only rise, and a daily pipeline that rebuilds, tests, deploys and rolls back on a failed live check.
+- **A browser canary for a subscription product:** it ran 11 customer-lifecycle scenarios on staging every day, with real email delivery and test-card payments, and caught billing bugs before release, including a cancellation that never reached the payment provider.
+- **Billing and access operations:** day-to-day refunds, access and failed-payment cases, plus checks between Stripe, the CRM and the login system.
+- **A help-center repair loop:** checks that found wrong answers already live, and corrections the loop opened and merged on its own.
+- **An operations control center:** a local cockpit that turns payments, CRM and analytics data into daily decision cards, with read-only access enforced in code.
 
 ### Background
 Seven years in phone sales and retention at Altice Portugal, and four years as a professional poker player and coach (game theory, expected value, decisions under uncertainty).
