@@ -2,7 +2,7 @@
 
 **AI Operations for billing, support and product quality** · Coimbra, Portugal (remote)
 
-I run billing, access and support operations at FlopHero, a subscription poker training product, and I build the AI agent systems around that work. I write the spec and the acceptance checks; AI coding agents in Claude Code, which I have used daily since 2025, write the code; I verify the result before it ships.
+Until January 2027 I run billing, access and support operations at FlopHero, a subscription poker training product, and I build the AI agent systems around that work. I write the spec and the acceptance checks; AI coding agents in Claude Code, which I have used daily since 2025, write the code; I verify the result before it ships.
 
 ### What I have built
 - **[aiworkcentral.com](https://aiworkcentral.com/):** a job board for AI training work, built and run with AI coding agents I direct. Nearly 4,000 commits in two months, a merge gate where no agent approves its own work (CI plus an independent reviewer agent against a written rule set), a test floor of over 16,000 tests that can only rise, and a daily pipeline that rebuilds, tests, deploys and rolls back on a failed live check.
