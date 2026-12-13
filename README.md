@@ -11,6 +11,8 @@ I run billing, access and support operations at FlopHero, a subscription poker t
 - **A help center that AI agents keep current:** a watcher maps each production change to the articles it touches, checks found wrong answers already live, and a repair loop opens and merges fixes on its own.
 - **An operations control center:** a local cockpit that turns payments, CRM and analytics data into daily decision cards, with read-only access enforced in code.
 
+**[Three things I fixed](CASES.md)**, with the before and after of each.
+
 ### Background
 Seven years in phone sales and retention at Altice Portugal, and four years as a professional poker player and coach (game theory, expected value, decisions under uncertainty).
 
