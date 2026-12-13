@@ -1,6 +1,6 @@
 # Three things I fixed
 
-Three problems I found and fixed at FlopHero (Algo Software), a subscription poker training product. I worked on all three with AI coding agents. Customer names and revenue are left out.
+Three problems I found and fixed at FlopHero (Algo Software), a subscription software product. I worked on all three with AI coding agents. Customer names and revenue are left out.
 
 ## 1. Paying customers missing from the CRM
 
