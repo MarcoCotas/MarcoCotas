@@ -14,6 +14,6 @@ Until January 2027 I run billing, access and support operations at FlopHero (Alg
 **[Three things I fixed](CASES.md)**, with the before and after of each.
 
 ### Background
-Seven years in phone sales and retention at Altice Portugal, and four years as a professional poker player and coach (game theory, expected value, decisions under uncertainty).
+Seven years in phone sales, retention and support at Altice Portugal.
 
 Portuguese (native) · English (fluent) · [LinkedIn](https://linkedin.com/in/marcocotas)
