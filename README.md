@@ -1,6 +1,6 @@
 # Marco Cotas
 
-**AI Operations for billing, support and product quality** · Coimbra, Portugal (remote)
+**AI Operations & Automation Specialist** · Coimbra, Portugal · open to remote or relocating
 
 Until January 2027 I run billing, access and support operations at FlopHero (Algo Software), a subscription software product, and I build the AI agent systems around that work. I write the spec and the acceptance checks; AI coding agents in Claude Code, which I have used daily since 2025, write the code; I verify the result before it ships.
 
