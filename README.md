@@ -2,7 +2,7 @@
 
 **AI Automation Specialist.** I find the work a team still does by hand, automate it with AI, and keep it running. I write the spec and the acceptance checks, AI coding agents write the code, and I verify the result before it ships.
 
-Coimbra, Portugal · remote or relocation · [LinkedIn](https://www.linkedin.com/in/marcocotas)
+Coimbra, Portugal · remote or relocation · [marcocotas.com](https://marcocotas.com) · [LinkedIn](https://www.linkedin.com/in/marcocotas)
 
 ### What I built
 - **[AI Work Central](https://aiworkcentral.com/):** a job board for AI training work that I built and run with AI coding agents. 3,000+ open roles from 20+ platforms. It also runs a public MCP server, so AI assistants can search the roles by country, language and pay. No AI agent approves its own work: every code change goes through 16,000+ tests and an independent reviewer agent.
