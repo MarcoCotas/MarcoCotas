@@ -1,6 +1,6 @@
 # Marco Cotas
 
-**AI Operations & Automation Specialist.** I build support, billing and operations automations for subscription software by directing AI coding agents and checking their work. I write the spec and the acceptance checks, the agents write the code, and I verify the result before it ships.
+**AI Automation Specialist.** I find the work a team still does by hand, automate it with AI, and keep it running. I write the spec and the acceptance checks, AI coding agents write the code, and I verify the result before it ships.
 
 Coimbra, Portugal · remote or relocation · [LinkedIn](https://www.linkedin.com/in/marcocotas)
 
@@ -13,10 +13,10 @@ Coimbra, Portugal · remote or relocation · [LinkedIn](https://www.linkedin.com
 **[Three problems I fixed](CASES.md):** 11 paying customers the CRM had missed, support alerts that had stopped while customers waited up to 2 days, and a partner branding tool fixed from 2 of 11 sites right to 11 of 11.
 
 ### How I work
-- Billing, access and support operations at FlopHero (Algo Software), a subscription software product, plus the agent systems around them: 435 pull requests merged into the product from June to November 2026.
+- Automation, support and operations at FlopHero (Algo Software), a subscription software product, plus the agent systems around them: 435 pull requests merged into the product from June to November 2026.
 - Handled refunds, failed payments and access issues myself, with live Stripe access and a refund budget from the CEO.
 - Helped build our own CRM to replace Zoho, plus the MCP server that connects AI agents to it.
-- A daily test that acted like a customer: it ran 11 scenarios on a copy of the product, with real emails and test payments, and caught 6 bugs before release, including cancellations Stripe never received.
+- A daily test that acted like a customer: it ran 11 scenarios on a copy of the product, with real emails and test payments, and caught 6 bugs, including cancellations Stripe never received.
 - When two systems should agree (Stripe, the CRM, who has access), I compare them on a schedule.
 - When I set up an alert, I also set up a way to notice if it stops.
 - Tools: Claude Code (daily since 2025), GitHub Actions, MCP, Stripe, Make.com, n8n.

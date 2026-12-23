@@ -4,13 +4,13 @@ Three problems I found and fixed at FlopHero (Algo Software), a subscription sof
 
 ## 1. Paying customers missing from the CRM
 
-**The problem.** Payments were in Stripe, but the CRM (where the team tracks customers) had stopped recording new ones for three months.
+**The problem.** 11 customers had paid in Stripe, but the CRM (where the team tracks customers) had missed them for three months.
 
 **What I did.** I compared the two, found the gap and got it fixed with AI coding agents. I kept comparing Stripe, the CRM and who had access to the product, which also showed people with access who were not paying. I emailed them myself and started automating that check.
 
 | Before | After |
 |---|---|
-| Stripe had 11 new paying customers; the CRM showed none. | The missing customers found, the cause fixed, and the two checked against each other from then on. |
+| 11 paying customers were in Stripe but not in the CRM. | The missing customers found, the cause fixed, and the two checked against each other from then on. |
 
 **What I learned.** If two systems should agree, someone has to compare them on a schedule.
 
@@ -30,11 +30,11 @@ Three problems I found and fixed at FlopHero (Algo Software), a subscription sof
 
 **The problem.** Partners could launch their own branded version of the product. The launch checklist marked steps as done without anyone checking them, and the tool that copied each partner's branding from their website got most of them wrong.
 
-**What I did.** I audited the checklist and had AI coding agents fix the branding tool, testing it on the partners' real websites. The CTO made my audit a required step before every partner launch.
+**What I did.** I audited the checklist and had AI coding agents fix the branding tool, testing it on the partners' real websites. The CTO added a launch check that came from my audit.
 
 | Before | After |
 |---|---|
-| Branding right on 2 of the 11 real partner sites; steps ticked without a check. | Branding right on all 11; the audit required before each launch. |
+| Branding right on 2 of the 11 real partner sites; steps ticked without a check. | Branding right on all 11; a new launch check that came from the audit. |
 
 **What I learned.** A tool can look fine until you run it on real examples.
 
