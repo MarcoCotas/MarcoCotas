@@ -1,13 +1,13 @@
 # Marco Cotas
 
-**AI Automation Specialist.** I find the work a team still does by hand, automate it with AI, and keep it running. I write the spec and the acceptance checks, AI coding agents write the code, and I verify the result before it ships.
+**AI Automation Specialist.** I find the work a team still does by hand, build the automation with AI, and keep it running. I write the spec and the acceptance checks, AI coding agents write the code, and I verify the result before it ships.
 
 Coimbra, Portugal · remote or relocation · [marcocotas.com](https://marcocotas.com) · [LinkedIn](https://www.linkedin.com/in/marcocotas)
 
 ### What I built
 - **[AI Work Central](https://aiworkcentral.com/):** a job board for AI training work that I built and run with AI coding agents. 3,000+ open roles from 20+ platforms. It also runs a public MCP server, so AI assistants can search the roles by country, language and pay. No AI agent approves its own work: every code change goes through 16,000+ tests and an independent reviewer agent.
 - **[AI Training Pay Index](https://aiworkcentral.com/pay-index):** the monthly median of the hourly pay AI training platforms list on public job posts, by platform and field. Open data under CC BY 4.0, [archived on Zenodo with a DOI](https://doi.org/10.5281/zenodo.24636241).
-- **[A help center built and checked by AI agents](https://app.flophero.com/knowledge-center):** at FlopHero (Algo Software) I wrote the original 90-article help center with AI agents and rebuilt it inside the product. The agents I set up to keep it current caught 3 wrong published answers (one on payments) and made 7 fixes on their own.
+- **[A help center built and checked by AI agents](https://app.flophero.com/knowledge-center):** at FlopHero (Algo Software) I wrote the original help center with AI agents and rebuilt it inside the product. The agents I set up to keep it current caught 3 wrong published answers (one on payments) and made 7 fixes on their own.
 - **[QuickerReply](https://quickerreply.com):** a business I built with AI agents: new websites for US home-service companies that email a reply to every quote request in under a minute.
 
 **[Three problems I fixed](CASES.md):** 11 paying customers the CRM had missed, support alerts that had stopped while customers waited up to 2 days, and a partner branding tool fixed from 2 of 11 sites right to 11 of 11.
